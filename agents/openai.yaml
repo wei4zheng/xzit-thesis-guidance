@@ -1,0 +1,4 @@
+interface:
+  display_name: "徐工院论文指导"
+  short_description: "徐州工程学院金融学院本科论文指导评阅与指导日志生成"
+  default_prompt: "Use $xzit-thesis-guidance to process a 徐州工程学院金融学院本科论文 into guidance, review comments, and guidance logs."

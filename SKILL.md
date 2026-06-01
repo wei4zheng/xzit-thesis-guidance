@@ -16,8 +16,9 @@ Use this skill for the recurring 徐州工程学院金融学院本科毕业论�
    - Advising log: generate a TXT log and upload it if configured.
    - If the user asks for "三件套", produce all three outputs.
 3. Extract evidence: student name, class, major, title, abstract, chapter outline, research method, data source, model/results, references, formatting issues, and any awards/practice facts supplied by the user.
-4. Write in formal Chinese suitable for 徐州工程学院金融学院本科毕业论文 administration. Keep comments specific to the thesis. Mark missing factual fields as `[待核对]`; never invent internships, awards, scores, duplication rates, signatures, or server details.
-5. Save deliverables beside the thesis or in the user-specified folder. Use file names:
+4. Treat the bundled school template `assets/templates/徐州工程学院金融学院毕业论文模板.doc` as the primary formatting basis when checking title pages, declarations, abstracts, contents, headings, captions, references, appendices, and final submission readiness.
+5. Write in formal Chinese suitable for 徐州工程学院金融学院本科毕业论文 administration. Keep comments specific to the thesis. Mark missing factual fields as `[待核对]`; never invent internships, awards, scores, duplication rates, signatures, or server details.
+6. Save deliverables beside the thesis or in the user-specified folder. Use file names:
    - `论文指导-{学生姓名}-{YYYYMMDD}.md`
    - `评阅意见-{学生姓名}-{YYYYMMDD}.md`
    - `指导日志-{学生姓名}-{YYYYMMDD}.txt`
@@ -36,6 +37,8 @@ Create a Markdown file that helps the student revise the thesis, not a generic e
 - Risk notes: plagiarism/AIGC/anonymous-review issues only when evidence is provided or school rules require checking.
 
 Make suggestions actionable. For finance/credit-risk theses, check whether the thesis explains data sources, sample construction, variable definitions, model assumptions, regression/diagnostic results, and whether conclusions match evidence.
+
+When the user asks for format review or finalization, compare the student's document against `assets/templates/徐州工程学院金融学院毕业论文模板.doc` before giving format judgments.
 
 ## Reviewer Evaluation Mode
 
